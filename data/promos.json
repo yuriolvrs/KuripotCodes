@@ -680,7 +680,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-06-01T02:42:24.016Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z",
+    "lastSeen": "2026-12-23T05:43:23.304Z",
     "endDate": "2027-01-31"
   },
   {
@@ -694,7 +694,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "ba6e2110a0d97c7e",
@@ -707,7 +707,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "06f3306c7d685e65",
@@ -721,7 +721,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-06T13:06:57.433Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "56b2eed1f67de15d",
@@ -734,7 +734,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "312ab0087c373a5b",
@@ -747,7 +747,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "c2f8ad9715834e61",
@@ -761,7 +761,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z",
+    "lastSeen": "2026-12-23T05:43:23.304Z",
     "firstTimeOnly": true
   },
   {
@@ -776,7 +776,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z",
+    "lastSeen": "2026-12-23T05:43:23.304Z",
     "firstTimeOnly": true
   },
   {
@@ -791,7 +791,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "565e22459a118b3c",
@@ -805,7 +805,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "03fb349b6c155696",
@@ -819,7 +819,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "4ad90bf6c49c933f",
@@ -834,7 +834,7 @@
     "endDate": "2026-12-31",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "86eae33607a27894",
@@ -848,7 +848,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "4e43c93e08d09309",
@@ -862,7 +862,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "f46a9b8653c65979",
@@ -876,7 +876,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "c5dff333d42ff4fe",
@@ -889,7 +889,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "8dc5bc133689d7ba",
@@ -903,7 +903,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "3a07ddbacd24bfa4",
@@ -917,7 +917,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "09b0fb6ddcc29bad",
@@ -931,7 +931,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-18T16:30:36.977Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "1508f8dd68c0e9c9",
@@ -946,7 +946,7 @@
     "endDate": "2026-12-31",
     "status": "active",
     "firstSeen": "2026-12-21T13:24:31.862Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "c87968a014f25a6e",
@@ -960,7 +960,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-22T06:24:25.367Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "e28a2a1e1a782b15",
@@ -974,7 +974,7 @@
     "endDate": "2026-12-24",
     "status": "active",
     "firstSeen": "2026-12-22T20:56:01.390Z",
-    "lastSeen": "2026-12-22T20:56:01.390Z"
+    "lastSeen": "2026-12-23T05:43:23.304Z"
   },
   {
     "id": "d186d6800a711460",
@@ -5590,51 +5590,5 @@
     "status": "active",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2026-11-24T20:53:33.485Z"
-  },
-  {
-    "id": "fa52a626c803b984",
-    "platform": "Foodpanda",
-    "title": "60% Off Your First Meal Order, Minimum Applies | foodpanda voucher code",
-    "code": "",
-    "description": "A minimum order is required to qualify for this first-order saving.",
-    "discountType": "percent",
-    "discountValue": "60%",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
-    "endDate": "2026-12-31",
-    "status": "active",
-    "firstSeen": "2026-11-12T06:54:15.117Z",
-    "lastSeen": "2026-11-22T21:07:52.133Z",
-    "firstTimeOnly": true
-  },
-  {
-    "id": "cae3e70ed1096d63",
-    "platform": "Shopee",
-    "title": "Claim P2,000 off latest HUAWEI devices with Shopee coupon today",
-    "code": "",
-    "description": "Claim P2,000 off latest HUAWEI devices with Shopee coupon today",
-    "discountType": "fixed",
-    "discountValue": "PHP 2000",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/electronics/claim-p2000-off-latest-huawei-devices-with-shopee-coupon/",
-    "endDate": "2027-01-03",
-    "status": "active",
-    "firstSeen": "2026-11-20T06:53:32.949Z",
-    "lastSeen": "2026-11-22T21:07:52.133Z"
-  },
-  {
-    "id": "a3500b3ca8501cd5",
-    "platform": "Shopee",
-    "title": "Take up to 5% off Pigeon products with Shopee discount",
-    "code": "",
-    "description": "Take up to 5% off Pigeon products with Shopee discount",
-    "discountType": "percent",
-    "discountValue": "5%",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/kids-and-toys/take-up-to-5-off-pigeon-products-with-shopee-discount/",
-    "endDate": "2027-01-03",
-    "status": "active",
-    "firstSeen": "2026-11-20T06:53:32.949Z",
-    "lastSeen": "2026-11-22T21:07:52.133Z"
   }
 ]
