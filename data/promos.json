@@ -708,7 +708,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-06-01T02:42:24.016Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z",
+    "lastSeen": "2026-12-25T20:44:00.368Z",
     "endDate": "2027-01-31"
   },
   {
@@ -722,7 +722,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "ba6e2110a0d97c7e",
@@ -735,7 +735,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "06f3306c7d685e65",
@@ -749,7 +749,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-06T13:06:57.433Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "56b2eed1f67de15d",
@@ -762,7 +762,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "312ab0087c373a5b",
@@ -775,7 +775,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "c2f8ad9715834e61",
@@ -789,7 +789,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z",
+    "lastSeen": "2026-12-25T20:44:00.368Z",
     "firstTimeOnly": true
   },
   {
@@ -804,7 +804,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z",
+    "lastSeen": "2026-12-25T20:44:00.368Z",
     "firstTimeOnly": true
   },
   {
@@ -819,7 +819,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "565e22459a118b3c",
@@ -833,7 +833,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "03fb349b6c155696",
@@ -847,7 +847,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "4ad90bf6c49c933f",
@@ -862,7 +862,7 @@
     "endDate": "2026-12-31",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "86eae33607a27894",
@@ -876,7 +876,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "4e43c93e08d09309",
@@ -890,7 +890,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "f46a9b8653c65979",
@@ -904,7 +904,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "c5dff333d42ff4fe",
@@ -917,7 +917,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "8dc5bc133689d7ba",
@@ -931,7 +931,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "3a07ddbacd24bfa4",
@@ -945,7 +945,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "09b0fb6ddcc29bad",
@@ -959,7 +959,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-18T16:30:36.977Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "1508f8dd68c0e9c9",
@@ -974,7 +974,7 @@
     "endDate": "2026-12-31",
     "status": "active",
     "firstSeen": "2026-12-21T13:24:31.862Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "c87968a014f25a6e",
@@ -988,7 +988,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-22T06:24:25.367Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "e28a2a1e1a782b15",
@@ -1002,7 +1002,7 @@
     "endDate": "2026-12-26",
     "status": "active",
     "firstSeen": "2026-12-22T20:56:01.390Z",
-    "lastSeen": "2026-12-25T12:29:24.334Z"
+    "lastSeen": "2026-12-25T20:44:00.368Z"
   },
   {
     "id": "205c07891f19f7e4",
@@ -5560,91 +5560,5 @@
     "firstSeen": "2026-11-25T15:54:03.489Z",
     "lastSeen": "2026-11-26T19:50:36.803Z",
     "firstTimeOnly": true
-  },
-  {
-    "id": "39a6bc5c61d67afa",
-    "platform": "Lazada",
-    "title": "Save up to 20% off DJI cameras with Lazada promo",
-    "code": "",
-    "description": "Upgrade your videography gear with top-tier equipment like the ultra-smooth DJI Osmo Pocket 3 or the rugged DJI Osmo Action 5 Pro at an exceptional price. Capture your most thrilling adventures and daily vlogs with outstanding image stabilization, crystal-clear 4K resolution, and wonderful convenience. Take advantage of this Lazada promo today to secure your premium action cameras with great value.",
-    "discountType": "percent",
-    "discountValue": "20%",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/travel-and-hotels/save-up-to-20-off-dji-cameras-with-lazada-promo/",
-    "endDate": "2026-12-31",
-    "status": "active",
-    "firstSeen": "2026-11-04T18:14:04.269Z",
-    "lastSeen": "2026-11-25T20:12:41.950Z"
-  },
-  {
-    "id": "d3f2d2de22603145",
-    "platform": "Lazada",
-    "title": "Get 35% off Puma collection with Lazada voucher",
-    "code": "",
-    "description": "Upgrade your wardrobe with trendy sneakers like the Puma Palermo and comfortable sportswear at an exceptional price. Enjoy premium athletic apparel and stylish lifestyle gear with outstanding durability. Claim this Lazada voucher today to secure your favorites with wonderful value.",
-    "discountType": "percent",
-    "discountValue": "35%",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/fashion/get-35-off-puma-collection-with-lazada-voucher/",
-    "endDate": "2026-12-30",
-    "status": "active",
-    "firstSeen": "2026-11-04T18:14:04.269Z",
-    "lastSeen": "2026-11-25T20:12:41.950Z"
-  },
-  {
-    "id": "b29131d1666faca9",
-    "platform": "Lazada",
-    "title": "Enjoy 8% off your Lazada haul and save up to PHP1,200",
-    "code": "",
-    "description": "8% OFF - Get 8% off eligible Lazada purchases with a minimum spend of PHP249, capped at PHP1,200 in savings. Shop fashion, beauty products, gadgets, and home essentials while the voucher is available.",
-    "discountType": "percent",
-    "discountValue": "8%",
-    "region": "Philippines",
-    "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=TG5vUk9oZ1EwY2hiL3d2b3B4MlMyd3ZESXg0ZkpJK3BuNkJpU2lnWG1xMFhzaHRTcFF6Y2tYd01XclBmOGswK05rT2lUSVViZlhHY3VCSUt3NFY3T3c9PQ&position=0&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "unknown",
-    "firstSeen": "2026-11-04T18:14:04.269Z",
-    "lastSeen": "2026-11-25T20:12:41.950Z"
-  },
-  {
-    "id": "10bd2bdd93ee9035",
-    "platform": "Lazada",
-    "title": "Unlock PHP900 off big-ticket finds on Lazada with a PHP8,999 minimum spend",
-    "code": "",
-    "description": "PHP900 OFF - Save PHP900 on eligible Lazada purchases when you spend at least PHP8,999. Explore deals on gadgets, home appliances, fashion, and other favorites while checking the voucher terms at checkout.",
-    "discountType": "fixed",
-    "discountValue": "PHP 900",
-    "region": "Philippines",
-    "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=eDIrdkdUTi9kUXlVa0JlMjRRUGt4QXc1SmUrcW1FWGU4K2JVUHFHNWNYcFkvUWN2RE93YjRYYS81OFAyYVpMb2R6QTltWXZFTThFUVh4MFl4d1UxR3c9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "unknown",
-    "firstSeen": "2026-11-04T18:14:04.269Z",
-    "lastSeen": "2026-11-25T20:12:41.950Z"
-  },
-  {
-    "id": "b652f38ce7c1326e",
-    "platform": "Lazada",
-    "title": "Claim PHP165 off your Lazada haul with a PHP1,499 minimum spend",
-    "code": "",
-    "description": "PHP165 OFF - Save PHP165 on eligible Lazada purchases when you spend at least PHP1,499. Shop for fashion, beauty, gadgets, home essentials, and more while checking the voucher terms at checkout.",
-    "discountType": "fixed",
-    "discountValue": "PHP 165",
-    "region": "Philippines",
-    "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=ZFBFVThUNzdsamQzazZJUFdvcVUwbUlLRGl1VUl3TTJkY2kzbC9lTDZTaFBUNkR0OUFXaXhsVHFOdnhSbCtRcFdBaUZRcE42VUxJM2lXbExMaW5sZWc9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "unknown",
-    "firstSeen": "2026-11-04T18:14:04.269Z",
-    "lastSeen": "2026-11-25T20:12:41.950Z"
-  },
-  {
-    "id": "98a7e773a86da659",
-    "platform": "Lazada",
-    "title": "Lazada Coupon: up to P10,000 off on selected Huawei products",
-    "code": "",
-    "description": "Save big on your next gadget with this Lazada coupon. Get up to P10,000 off selected Huawei products, including smartphones, tablets, laptops, smartwatches, and earbuds. Shop from Huawei’s official store on Lazada for genuine devices with official warranty. Discounts vary per item, so check the product page for the final price.",
-    "discountType": "fixed",
-    "discountValue": "PHP 10",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/electronics/lazada-coupon-up-to-p10000-off-on-selected-huawei-products/",
-    "status": "unknown",
-    "firstSeen": "2026-11-20T06:53:32.949Z",
-    "lastSeen": "2026-11-25T20:12:41.950Z"
   }
 ]
