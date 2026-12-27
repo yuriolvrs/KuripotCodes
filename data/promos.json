@@ -708,7 +708,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-06-01T02:42:24.016Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z",
+    "lastSeen": "2026-12-27T17:07:40.607Z",
     "endDate": "2027-01-31"
   },
   {
@@ -722,7 +722,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "ba6e2110a0d97c7e",
@@ -735,7 +735,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "06f3306c7d685e65",
@@ -749,7 +749,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-06T13:06:57.433Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "56b2eed1f67de15d",
@@ -762,7 +762,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "312ab0087c373a5b",
@@ -775,7 +775,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "c2f8ad9715834e61",
@@ -789,7 +789,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z",
+    "lastSeen": "2026-12-27T17:07:40.607Z",
     "firstTimeOnly": true
   },
   {
@@ -804,7 +804,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z",
+    "lastSeen": "2026-12-27T17:07:40.607Z",
     "firstTimeOnly": true
   },
   {
@@ -819,7 +819,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "565e22459a118b3c",
@@ -833,7 +833,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "03fb349b6c155696",
@@ -847,7 +847,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "86eae33607a27894",
@@ -861,7 +861,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "4e43c93e08d09309",
@@ -875,7 +875,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "f46a9b8653c65979",
@@ -889,7 +889,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "c5dff333d42ff4fe",
@@ -902,7 +902,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "8dc5bc133689d7ba",
@@ -916,7 +916,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "3a07ddbacd24bfa4",
@@ -930,7 +930,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "09b0fb6ddcc29bad",
@@ -944,7 +944,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-18T16:30:36.977Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "1508f8dd68c0e9c9",
@@ -959,7 +959,7 @@
     "endDate": "2026-12-31",
     "status": "active",
     "firstSeen": "2026-12-21T13:24:31.862Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "c87968a014f25a6e",
@@ -973,7 +973,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-22T06:24:25.367Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "e28a2a1e1a782b15",
@@ -987,7 +987,7 @@
     "endDate": "2026-12-29",
     "status": "active",
     "firstSeen": "2026-12-22T20:56:01.390Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "831c248dbd0ef3af",
@@ -1001,7 +1001,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-27T11:57:41.700Z"
+    "lastSeen": "2026-12-27T17:07:40.607Z"
   },
   {
     "id": "4ad90bf6c49c933f",
@@ -4673,66 +4673,6 @@
     "lastSeen": "2026-12-13T13:00:41.481Z"
   },
   {
-    "id": "2f2d1e06d5d8689e",
-    "platform": "Shopee",
-    "title": "[12.12 Sale] Shopee Promo: up to 70% off on selected items",
-    "code": "",
-    "description": "The Shopee 12.12 Sale is here! Get up to 70% off selected items across categories, including gadgets, fashion, beauty, home essentials and groceries. It's one of the year's biggest sales, so it's a good time to finish your holiday shopping and stock up for the new year. Watch out for flash deals and check out early before the best items sell out.",
-    "discountType": "percent",
-    "discountValue": "70%",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/weekly-exclusive/12-12-sale-shopee-promo-up-to-70-off-on-selected-items/",
-    "endDate": "2026-12-15",
-    "status": "expired",
-    "firstSeen": "2026-12-06T14:37:04.177Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "1086267cc37b0112",
-    "platform": "Shopee",
-    "title": "[Komo] Shopee 12.12 Sale Coupon: P100 off on sitewide",
-    "code": "",
-    "description": "Shop smarter this 12.12 with Komo! Get P100 off sitewide with this Shopee 12.12 Sale coupon when you pay using your Komo account or card. It works on everything from daily essentials to holiday gifts, so it's an easy way to stretch your budget. Claim the coupon early, as redemptions are limited.",
-    "discountType": "fixed",
-    "discountValue": "PHP 100",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/weekly-exclusive/komo-shopee-12-12-sale-coupon-p100-off-on-sitewide/",
-    "endDate": "2026-12-15",
-    "status": "expired",
-    "firstSeen": "2026-12-06T14:37:04.177Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "50185f2657eb611c",
-    "platform": "Shopee",
-    "title": "[Eastwest] Shopee 12.12 Sale Voucher: P200 off on all products",
-    "code": "",
-    "description": "Exclusive for EastWest cardholders! Use this Shopee 12.12 Sale voucher to get P200 off all products, from gadgets and fashion to beauty, home essentials and groceries. Simply claim the voucher and pay with your EastWest card at checkout to enjoy the discount. Vouchers are limited, so check out early during the 12.12 Sale.",
-    "discountType": "fixed",
-    "discountValue": "PHP 200",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/weekly-exclusive/eastwest-shopee-12-12-sale-voucher-p200-off-on-all-products/",
-    "endDate": "2026-12-15",
-    "status": "expired",
-    "firstSeen": "2026-12-06T14:37:04.177Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "7018d541039f4717",
-    "platform": "Lazada",
-    "title": "Lazada 12.12 voucher: P5,000 off Dyson products",
-    "code": "",
-    "description": "Upgrade your home with premium Dyson products while enjoying a major price cut. Apply the Lazada 12.12 voucher to get P5,000 off Dyson products.",
-    "discountType": "fixed",
-    "discountValue": "PHP 5000",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/electronics/lazada-12-12-voucher-p5000-off-dyson-products/",
-    "endDate": "2026-12-17",
-    "status": "expired",
-    "firstSeen": "2026-12-06T14:37:04.177Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
     "id": "fd2c34e9f1a5da08",
     "platform": "Shopee",
     "title": "Celebrate the holidays with up to 70% off during the Shopee 12.12 Sale",
@@ -4785,66 +4725,6 @@
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=YzJKdnpITkV2ZGcybk9tT21peUZubUptdi9tNU1jTmgxeDU1SWIzMDJVUzQvOW9UTkxRamVYOU91S0pzdmR3aDBwbTg1WHhoVktaZ3gydHNkd1dhRGc9PQ&position=18&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
     "status": "unknown",
     "firstSeen": "2026-12-06T14:37:04.177Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "0f627772d2752408",
-    "platform": "Shopee",
-    "title": "[12.12 Sale] Shopee Voucher: Free shipping up to P200 off on all items",
-    "code": "",
-    "description": "Shop more and pay less for delivery this 12.12! Claim this Shopee voucher to get free shipping, up to P200 off shipping fees, on all items, from gadgets and fashion to groceries and holiday gifts. Fill your cart with everything on your list without worrying about delivery costs. Vouchers are limited, so claim yours early and check out during the 12.12 Sale",
-    "discountType": "fixed",
-    "discountValue": "PHP 200",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/weekly-exclusive/12-12-sale-shopee-voucher-free-shipping-up-to-p200-off-on-all-items/",
-    "endDate": "2026-12-15",
-    "status": "expired",
-    "firstSeen": "2026-12-11T07:43:05.316Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "9680400aed214bbc",
-    "platform": "Lazada",
-    "title": "Lazada 12.12 voucher: P3,000 off Dyson Airwrap Co-anda2x ™ hair multi-styler & dryer",
-    "code": "",
-    "description": "Upgrade your hair styling routine with the Dyson Airwrap Co-anda2x™ Hair Multi-Styler & Dryer and enjoy P3,000 off with Lazada 12.12 voucher. Take advantage of this special deal to bring home your preferred Dyson styling tool at a lower price during the 12.12 Sale.",
-    "discountType": "fixed",
-    "discountValue": "PHP 3000",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/electronics/lazada-12-12-voucher-p3000-off-dyson-airwrap-co-anda2x-hair-multi-styler-dryer/",
-    "endDate": "2026-12-17",
-    "status": "expired",
-    "firstSeen": "2026-12-11T07:43:05.316Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "44bb10d7a7e76d18",
-    "platform": "Lazada",
-    "title": "Lazada 12.12 coupon: P120 off min. spend P5,000 on Xiaomi products",
-    "code": "",
-    "description": "Shop your favorite Xiaomi gadgets and electronics for less with Lazada 12.12 coupon. Enjoy P120 off your order with a minimum spend of P5,000 and grab your preferred Xiaomi devices and accessories while making the most of the 12.12 shopping deals.",
-    "discountType": "fixed",
-    "discountValue": "PHP 120",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/electronics/lazada-12-12-coupon-p120-off-min-spend-p5000-on-xiaomi-products/",
-    "endDate": "2026-12-15",
-    "status": "expired",
-    "firstSeen": "2026-12-11T07:43:05.316Z",
-    "lastSeen": "2026-12-13T13:00:41.481Z"
-  },
-  {
-    "id": "c616098cbaf92598",
-    "platform": "Lazada",
-    "title": "Lazada 12.12 coupon: 20% off Adidas collection",
-    "code": "",
-    "description": "Upgrade your sportswear lineup for less with Lazada 12.12 coupon and enjoy 20% off the Adidas collection. Discover sneakers, activewear, and everyday essentials to refresh your wardrobe while making the most of this 12.12 shopping event.",
-    "discountType": "percent",
-    "discountValue": "20%",
-    "region": "Philippines",
-    "sourceUrl": "https://iprice.ph/sports-and-outdoors/lazada-12-12-coupon-20-off-adidas-collection/",
-    "endDate": "2026-12-17",
-    "status": "expired",
-    "firstSeen": "2026-12-11T07:43:05.316Z",
     "lastSeen": "2026-12-13T13:00:41.481Z"
   },
   {
