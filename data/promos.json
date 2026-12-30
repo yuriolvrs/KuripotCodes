@@ -708,7 +708,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-06-01T02:42:24.016Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z",
+    "lastSeen": "2026-12-30T13:01:18.886Z",
     "endDate": "2027-01-31"
   },
   {
@@ -722,7 +722,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "ba6e2110a0d97c7e",
@@ -735,7 +735,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "56b2eed1f67de15d",
@@ -748,7 +748,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "312ab0087c373a5b",
@@ -761,7 +761,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "c2f8ad9715834e61",
@@ -775,7 +775,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z",
+    "lastSeen": "2026-12-30T13:01:18.886Z",
     "firstTimeOnly": true
   },
   {
@@ -790,7 +790,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z",
+    "lastSeen": "2026-12-30T13:01:18.886Z",
     "firstTimeOnly": true
   },
   {
@@ -805,7 +805,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "565e22459a118b3c",
@@ -819,7 +819,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "03fb349b6c155696",
@@ -833,7 +833,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "86eae33607a27894",
@@ -847,7 +847,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "4e43c93e08d09309",
@@ -861,7 +861,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "f46a9b8653c65979",
@@ -875,7 +875,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "c5dff333d42ff4fe",
@@ -888,7 +888,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "8dc5bc133689d7ba",
@@ -902,7 +902,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "3a07ddbacd24bfa4",
@@ -916,7 +916,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "09b0fb6ddcc29bad",
@@ -930,7 +930,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-18T16:30:36.977Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "1508f8dd68c0e9c9",
@@ -945,7 +945,7 @@
     "endDate": "2026-12-31",
     "status": "active",
     "firstSeen": "2026-12-21T13:24:31.862Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "c87968a014f25a6e",
@@ -959,7 +959,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-22T06:24:25.367Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "4ad90bf6c49c933f",
@@ -973,7 +973,21 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2026-12-30T05:54:38.560Z"
+    "lastSeen": "2026-12-30T13:01:18.886Z"
+  },
+  {
+    "id": "e28a2a1e1a782b15",
+    "platform": "Lazada",
+    "title": "Free shipping in the Lazada app | Get the Lazada app",
+    "code": "",
+    "description": "FREE SHIPPING",
+    "discountType": "free_ride",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/lazada",
+    "endDate": "2026-12-31",
+    "status": "active",
+    "firstSeen": "2026-12-22T20:56:01.390Z",
+    "lastSeen": "2026-12-30T13:01:18.886Z"
   },
   {
     "id": "d186d6800a711460",
@@ -988,20 +1002,6 @@
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
     "lastSeen": "2026-12-30T05:54:38.560Z"
-  },
-  {
-    "id": "e28a2a1e1a782b15",
-    "platform": "Lazada",
-    "title": "Free shipping in the Lazada app | Get the Lazada app",
-    "code": "",
-    "description": "FREE SHIPPING",
-    "discountType": "free_ride",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/lazada",
-    "endDate": "2026-12-29",
-    "status": "expired",
-    "firstSeen": "2026-12-22T20:56:01.390Z",
-    "lastSeen": "2026-12-29T00:15:51.242Z"
   },
   {
     "id": "205c07891f19f7e4",
@@ -4614,22 +4614,6 @@
     "firstTimeOnly": true
   },
   {
-    "id": "00e8e8233d044dce",
-    "platform": "Foodpanda",
-    "title": "50% off Your First Grocery Order on Everything and Free Delivery on Selected Orders",
-    "code": "",
-    "description": "Receive 50% off your first grocery order and benefit from free delivery from local stores. This limited-time offer makes it easier to stock up on household essentials.",
-    "discountType": "free_ride",
-    "discountValue": "50%",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
-    "endDate": "2026-12-16",
-    "status": "expired",
-    "firstSeen": "2026-12-09T19:14:39.575Z",
-    "lastSeen": "2026-12-16T11:37:00.702Z",
-    "firstTimeOnly": true
-  },
-  {
     "id": "1d62fe9e1d9c9f0a",
     "platform": "Lazada",
     "title": "Claim PHP165 off Lazada 12.12 voucher on your haul with a PHP1,499 minimum spend",
@@ -5117,20 +5101,5 @@
     "status": "active",
     "firstSeen": "2026-10-13T12:51:41.286Z",
     "lastSeen": "2026-11-30T23:43:27.585Z"
-  },
-  {
-    "id": "3221f2503e0d6088",
-    "platform": "Shopee",
-    "title": "20% Off Minimum Spend ₱500, Capped at ₱80 | Shopee coupon",
-    "code": "",
-    "description": "Enjoy £5 off your next purchase when you use the Shopee coupon, exclusively for existing users. This offer is valid only at selected shops.",
-    "discountType": "percent",
-    "discountValue": "20%",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/shopee",
-    "endDate": "2026-12-31",
-    "status": "active",
-    "firstSeen": "2026-11-25T15:54:03.489Z",
-    "lastSeen": "2026-11-30T07:45:54.626Z"
   }
 ]
