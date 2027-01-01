@@ -708,7 +708,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-06-01T02:42:24.016Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z",
     "endDate": "2027-01-31"
   },
   {
@@ -722,7 +722,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "ba6e2110a0d97c7e",
@@ -735,7 +735,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "56b2eed1f67de15d",
@@ -748,7 +748,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "312ab0087c373a5b",
@@ -761,7 +761,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "c2f8ad9715834e61",
@@ -775,7 +775,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z",
     "firstTimeOnly": true
   },
   {
@@ -790,7 +790,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z",
     "firstTimeOnly": true
   },
   {
@@ -805,7 +805,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "565e22459a118b3c",
@@ -819,7 +819,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "03fb349b6c155696",
@@ -833,7 +833,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "86eae33607a27894",
@@ -847,35 +847,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
-  },
-  {
-    "id": "4e43c93e08d09309",
-    "platform": "Shopee",
-    "title": "P300 off Security Bank | Shopee coupon [Every Thursday]",
-    "code": "",
-    "description": "Apply this Shopee coupon at checkout and enjoy huge savings today!",
-    "discountType": "fixed",
-    "discountValue": "PHP 300",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/shopee",
-    "status": "active",
-    "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
-  },
-  {
-    "id": "f46a9b8653c65979",
-    "platform": "Shopee",
-    "title": "P200 off Metro Bank | Shopee coupon [Every Friday]",
-    "code": "",
-    "description": "Apply this Shopee coupon at checkout and enjoy huge savings today!",
-    "discountType": "fixed",
-    "discountValue": "PHP 200",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/shopee",
-    "status": "active",
-    "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "c5dff333d42ff4fe",
@@ -888,7 +860,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "8dc5bc133689d7ba",
@@ -902,35 +874,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
-  },
-  {
-    "id": "3a07ddbacd24bfa4",
-    "platform": "Lazada",
-    "title": "12% Off Mastercard Every Monday | Lazada promo code",
-    "code": "",
-    "description": "Save 12% on your order with the Lazada promo code, available only on Mondays between 9 am and 5 pm when you pay using Mastercard.",
-    "discountType": "percent",
-    "discountValue": "12%",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/lazada",
-    "status": "active",
-    "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
-  },
-  {
-    "id": "c87968a014f25a6e",
-    "platform": "Foodpanda",
-    "title": "50% Off the 12-Month pandapro Plan with foodpanda voucher code",
-    "code": "",
-    "description": "Choose the yearly subscription and apply the promo code to your selected plan.",
-    "discountType": "percent",
-    "discountValue": "50%",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
-    "status": "active",
-    "firstSeen": "2026-12-22T06:24:25.367Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "4ad90bf6c49c933f",
@@ -944,7 +888,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-01T06:22:33.502Z"
+    "lastSeen": "2027-01-01T13:52:45.517Z"
   },
   {
     "id": "d186d6800a711460",
@@ -958,6 +902,148 @@
     "endDate": "2027-01-02",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z"
+  },
+  {
+    "id": "1508f8dd68c0e9c9",
+    "platform": "Foodpanda",
+    "title": "Up to 20% Off Group Orders When Shopping Together with foodpanda voucher code",
+    "code": "",
+    "description": "Combine your purchases with others, then enter the code at checkout.",
+    "discountType": "percent",
+    "discountValue": "20%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
+    "status": "active",
+    "firstSeen": "2026-12-21T13:24:31.862Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z"
+  },
+  {
+    "id": "3221f2503e0d6088",
+    "platform": "Shopee",
+    "title": "20% Off Minimum Spend ₱500, Capped at ₱80 | Shopee coupon",
+    "code": "",
+    "description": "Enjoy £5 off your next purchase when you use the Shopee coupon, exclusively for existing users. This offer is valid only at selected shops.",
+    "discountType": "percent",
+    "discountValue": "20%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/shopee",
+    "status": "active",
+    "firstSeen": "2027-01-01T13:52:45.517Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z"
+  },
+  {
+    "id": "67c25938bf8132db",
+    "platform": "Shopee",
+    "title": "60% Off Minimum Spend ₱300, Capped at ₱150 | Shopee coupon",
+    "code": "",
+    "description": "New users can take advantage of a special offer with the Shopee coupon for a one-time saving. This promotion is applicable at selected shops.",
+    "discountType": "percent",
+    "discountValue": "60%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/shopee",
+    "status": "active",
+    "firstSeen": "2027-01-01T13:52:45.517Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z",
+    "firstTimeOnly": true
+  },
+  {
+    "id": "f5c151f65c5e7cd7",
+    "platform": "Lazada",
+    "title": "Enjoy a 35% discount on selected | Lazada promo code",
+    "code": "",
+    "description": "Enter the code during the checkout process and see the cost drop! Take advantage of savings and make your purchase today!",
+    "discountType": "percent",
+    "discountValue": "35%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/lazada",
+    "status": "active",
+    "firstSeen": "2027-01-01T13:52:45.517Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z"
+  },
+  {
+    "id": "3ecba046c453936c",
+    "platform": "Foodpanda",
+    "title": "₱100 off Selecta Ice Cream - Sta Cruz Manila with foodpanda voucher code",
+    "code": "",
+    "description": "Enter the code at checkout to redeem the offer.",
+    "discountType": "fixed",
+    "discountValue": "PHP 100",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
+    "status": "active",
+    "firstSeen": "2027-01-01T13:52:45.517Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z"
+  },
+  {
+    "id": "fa52a626c803b984",
+    "platform": "Foodpanda",
+    "title": "60% Off Your First Meal Order, Minimum Applies | foodpanda voucher code",
+    "code": "",
+    "description": "A minimum order is required to qualify for this first-order saving.",
+    "discountType": "percent",
+    "discountValue": "60%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
+    "status": "active",
+    "firstSeen": "2027-01-01T13:52:45.517Z",
+    "lastSeen": "2027-01-01T13:52:45.517Z",
+    "firstTimeOnly": true
+  },
+  {
+    "id": "4e43c93e08d09309",
+    "platform": "Shopee",
+    "title": "P300 off Security Bank | Shopee coupon [Every Thursday]",
+    "code": "",
+    "description": "Apply this Shopee coupon at checkout and enjoy huge savings today!",
+    "discountType": "fixed",
+    "discountValue": "PHP 300",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/shopee",
+    "status": "unknown",
+    "firstSeen": "2026-08-05T07:45:05.962Z",
+    "lastSeen": "2027-01-01T06:22:33.502Z"
+  },
+  {
+    "id": "f46a9b8653c65979",
+    "platform": "Shopee",
+    "title": "P200 off Metro Bank | Shopee coupon [Every Friday]",
+    "code": "",
+    "description": "Apply this Shopee coupon at checkout and enjoy huge savings today!",
+    "discountType": "fixed",
+    "discountValue": "PHP 200",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/shopee",
+    "status": "unknown",
+    "firstSeen": "2026-12-18T04:57:14.764Z",
+    "lastSeen": "2027-01-01T06:22:33.502Z"
+  },
+  {
+    "id": "3a07ddbacd24bfa4",
+    "platform": "Lazada",
+    "title": "12% Off Mastercard Every Monday | Lazada promo code",
+    "code": "",
+    "description": "Save 12% on your order with the Lazada promo code, available only on Mondays between 9 am and 5 pm when you pay using Mastercard.",
+    "discountType": "percent",
+    "discountValue": "12%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/lazada",
+    "status": "unknown",
+    "firstSeen": "2026-12-18T04:57:14.764Z",
+    "lastSeen": "2027-01-01T06:22:33.502Z"
+  },
+  {
+    "id": "c87968a014f25a6e",
+    "platform": "Foodpanda",
+    "title": "50% Off the 12-Month pandapro Plan with foodpanda voucher code",
+    "code": "",
+    "description": "Choose the yearly subscription and apply the promo code to your selected plan.",
+    "discountType": "percent",
+    "discountValue": "50%",
+    "region": "Philippines",
+    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
+    "status": "unknown",
+    "firstSeen": "2026-12-22T06:24:25.367Z",
     "lastSeen": "2027-01-01T06:22:33.502Z"
   },
   {
@@ -1012,24 +1098,9 @@
     "discountValue": "PHP 100",
     "region": "Philippines",
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-18T16:30:36.977Z",
     "lastSeen": "2027-01-01T06:22:33.502Z"
-  },
-  {
-    "id": "1508f8dd68c0e9c9",
-    "platform": "Foodpanda",
-    "title": "Up to 20% Off Group Orders When Shopping Together with foodpanda voucher code",
-    "code": "",
-    "description": "Combine your purchases with others, then enter the code at checkout.",
-    "discountType": "percent",
-    "discountValue": "20%",
-    "region": "Philippines",
-    "sourceUrl": "https://www.picodi.com/ph/foodpanda",
-    "endDate": "2026-12-31",
-    "status": "expired",
-    "firstSeen": "2026-12-21T13:24:31.862Z",
-    "lastSeen": "2026-12-31T13:21:15.985Z"
   },
   {
     "id": "e28a2a1e1a782b15",
