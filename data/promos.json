@@ -23,7 +23,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=aGdSdWJPdzFoUFlJZUZ2dHErRENKWUVYekRKQTl2UzM4NEVQWkErb3ArSHRwY0NFWGNaS200OWpTd3Z5T21tV1E5MTZDRlpudE0zZUZCNmcraFR3cmc9PQ&position=3&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-08-05T07:45:05.962Z",
     "lastSeen": "2027-01-02T05:46:30.833Z",
     "firstTimeOnly": true
@@ -37,7 +37,7 @@
     "discountType": "percent",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=d25odUwySmdMeCtMSjZyQWRIM1grbGtiajh6K05md1lMMy9XdENYOXo2V2NiU1BhczNzRmR3RnNFazhITXdCeTd1L0xCakgrTlVndHB0QWFrRTNqTWc9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-08-05T07:45:05.962Z",
     "lastSeen": "2027-01-02T05:46:30.833Z",
     "discountValue": "15%"
@@ -52,7 +52,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=ZnVGWGxXeTNuS01NeEFhMjBQYytsSlE1b0d5bms2MW1NUGVoNjdrY0VOQkVnbkd1TWlGSmRybmFPa1gwMWh1SVlUNVQ1Z3VKd0RrSXArMUNhL29kUmc9PQ&position=0&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -66,7 +66,7 @@
     "discountValue": "10%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=SmRHalBvajNUMXlzcCtyRkhES052OGJUZjdDa0Y0M0dNZCtUTnN4MHRlUGRDbEx6SlV5bUR4TzY0TVVtU0tyMlpqSVptODNWWkNkQzdXblZpbnROTHc9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -80,7 +80,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=a3piR3o0Vng2QVNxcVdybGNnTHpmUm9DMEtveks2Z2UyMUVrMVpDbmRmRG0wdXJwUE10dXVSaVh1dDIzRFUxcE4yYzJtZVh4WE4vOGZmYk83N1EvbEE9PQ&position=8&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -94,7 +94,7 @@
     "discountValue": "PHP 250",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=OWZZMGo5dVFueTJNNU8zaWRyVHU2bTNKejJsU1FVMFY0VFIyV2ZJQ2N4dGFFTllmeUg4bTlCZlFUblFrZkRoQ1FHMW5pU005MzVpZjByTE1pcmdIYnc9PQ&position=6&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -136,7 +136,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=ejlVUzkycEZuWWgzTEFCY2pUb2lWZkQvQ2lHTHkrS0diTnhFdnUrR1haZ1JRV0FtZE5jNzU0Z2RYSytFSE5BbjE3U3ZNelcyUmtpZlRlbS9PUkwrdkE9PQ&position=0&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -150,7 +150,7 @@
     "discountValue": "PHP 100",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=YlpxenBUZFdFbUo5eTNteTZBUnlLK3kvT05UeU1lYzZtRjk1MUNRMUxpOXRKVHRrWXFlMUprbk5zNmJTQ0J5Y0xLaWdLejAxZk50RytZcm9BRHljQUE9PQ&position=4&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -164,7 +164,7 @@
     "discountValue": "PHP 75",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=dGJmalZPR2VoR3llbVNqeVdRb3RsVCtZMzJoUk9mc25XdXdIYUV2cVJIT3h1SjJHQ3p4b3FkQkJIOXEycUNnT0ZKR3J1Z2V0M0NGbFM4dllxNk5DVUE9PQ&position=7&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -306,7 +306,7 @@
     "discountValue": "PHP 125",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=L3Z3d0tGeHArOTQ4RnVhM1Z2cDZGcUFDWmE1b0JLTFNrQmorN0Q5L1pRamR4S1d0YWFLcTZ2T0EvU3VNU2RMNFdsVCs3ZHZkRDJlR1lPaDVubm4wdGc9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -320,7 +320,7 @@
     "discountValue": "PHP 200",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=ekJLUWVlVEFHalIrSjJES1M4VjhsWDV3Z3RXZXgvTjREMHY0SXNydVpsQmdLTmVyTlZXaUloNnB6RUVUNlZZRnRSZ01KTUNXSjhaV011eXJhYmEwQ2c9PQ&position=0&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -334,7 +334,7 @@
     "discountValue": "PHP 300",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=WXhCa0NZalVEbGYzb0xhb1U4blRaSWVhaENpb3pxVVNvWUZ4TFp0QnhrcDRtSC9TdGVxMG4rTjlId0t6THREVFQyd1RuTXVBWEJuNm45MHNkUGNPUEE9PQ&position=5&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -376,7 +376,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=MUZ5bjEwMUFSWWV1KzB4V2tHWFViUHlDdHdjYUhqS0tLSFA3QVpvNHVnSzdaQ2k3TTY5N0RCOUFMY2JHOUt3UStQaTF0eGVINldOc2FtcktVZXRmV3c9PQ&position=3&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -390,7 +390,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=NkZDS3gxTVJJV0FMOGxsdFZGZjlzVlFzVXV4QlR2YitOaTBLWEI1RWk3VjgvVU1zcnprcGxjWGJUZlNtLzN2TXZXcG5pSkJ0ZlNoaFF0MzJlSUIxQ0E9PQ&position=3&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z",
     "firstTimeOnly": true
@@ -404,7 +404,7 @@
     "discountType": "unknown",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=V1FWYnR5cnoyR0gwc1FrYlU4Z3FXQ3BRamZrQVVxdDBzZStsZTI3K3p1ZFJpb1hsdEltekUzK2V5d1NVcmlYUFROM3EreENEV1krWklydXhXVllQUWc9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -418,7 +418,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=ODB6WUJuYy9aNEI4cTRSZEhRN2wwRFZjZGtHdGtNQS9rU0dVMVlpUDVVZTFQVUo4Y3ZkZG84bW1PRVpXdHVzTm43STJOOVN1U1QxLy9hVEpVek96VFE9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z",
     "firstTimeOnly": true
@@ -433,7 +433,7 @@
     "discountValue": "PHP 500",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=Q3J6RERvNTNJUkRtSVlqV09MbzlqdTdCOWY2NGtCRi94eWdGTjRGU3BQWGtxTUJNZEsva0gyZkdNam5qMkc5dVpkVUVWVUg2aU5vOWtmd1hCaE9kWEE9PQ&position=4&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -447,7 +447,7 @@
     "discountValue": "PHP 100",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=K1R2OGRURFpJOFhpWDl6emIzYXBRRFpIemJiVVY5NENoK2RQNFdyZGpscXNsa2k5d1VBc0Q1VGNVWm1SbS9LY3RYakJWWnhhTitoRHJwdFFUNUx6Wnc9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -461,7 +461,7 @@
     "discountValue": "PHP 95",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=SUtHNFZncEJuQzhVSVExZnU5N3hER1BWelE4bEZTTk9PcS9RWWVuT3RHQ0FaRVN1VXVMbGxYaHI4Q1lQT3hDOWVIYzFKZ05rakpiK2IzZm5nUE02b2c9PQ&position=14&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-23T17:36:06.387Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -475,7 +475,7 @@
     "discountValue": "PHP 120",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=a1FpTHVsSXI3M0hSWUtTdERhVCtrMWJicmJNMDVvTU9zbDV0WVNEU3FjYWNIZ0lzUGJHUEEzT1Z6MjJiRmRoK2FZL2h6cE92bS9za1dySTE5MjFNa0E9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-23T17:36:06.387Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -698,7 +698,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-06-01T02:42:24.016Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z",
+    "lastSeen": "2027-01-02T12:31:02.898Z",
     "endDate": "2027-01-31"
   },
   {
@@ -712,7 +712,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "ba6e2110a0d97c7e",
@@ -725,7 +725,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "56b2eed1f67de15d",
@@ -738,7 +738,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "312ab0087c373a5b",
@@ -751,7 +751,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-11-14T19:59:37.942Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "c2f8ad9715834e61",
@@ -765,7 +765,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z",
+    "lastSeen": "2027-01-02T12:31:02.898Z",
     "firstTimeOnly": true
   },
   {
@@ -780,7 +780,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z",
+    "lastSeen": "2027-01-02T12:31:02.898Z",
     "firstTimeOnly": true
   },
   {
@@ -795,7 +795,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-15T07:58:49.649Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "565e22459a118b3c",
@@ -809,7 +809,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "03fb349b6c155696",
@@ -823,7 +823,7 @@
     "sourceUrl": "https://www.picodi.com/ph/grab",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "86eae33607a27894",
@@ -837,7 +837,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2026-08-05T07:45:05.962Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "c5dff333d42ff4fe",
@@ -850,7 +850,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "8dc5bc133689d7ba",
@@ -864,7 +864,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2026-12-18T04:57:14.764Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "4ad90bf6c49c933f",
@@ -878,7 +878,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "d186d6800a711460",
@@ -889,10 +889,10 @@
     "discountType": "free_ride",
     "region": "Philippines",
     "sourceUrl": "https://www.picodi.com/ph/lazada",
-    "endDate": "2027-01-02",
+    "endDate": "2027-01-03",
     "status": "active",
     "firstSeen": "2026-12-17T16:57:21.734Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "1508f8dd68c0e9c9",
@@ -906,7 +906,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2026-12-21T13:24:31.862Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "3221f2503e0d6088",
@@ -920,7 +920,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2027-01-01T13:52:45.517Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "67c25938bf8132db",
@@ -934,7 +934,7 @@
     "sourceUrl": "https://www.picodi.com/ph/shopee",
     "status": "active",
     "firstSeen": "2027-01-01T13:52:45.517Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z",
+    "lastSeen": "2027-01-02T12:31:02.898Z",
     "firstTimeOnly": true
   },
   {
@@ -949,7 +949,7 @@
     "sourceUrl": "https://www.picodi.com/ph/lazada",
     "status": "active",
     "firstSeen": "2027-01-01T13:52:45.517Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "3ecba046c453936c",
@@ -963,7 +963,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2027-01-01T13:52:45.517Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z"
+    "lastSeen": "2027-01-02T12:31:02.898Z"
   },
   {
     "id": "fa52a626c803b984",
@@ -977,7 +977,7 @@
     "sourceUrl": "https://www.picodi.com/ph/foodpanda",
     "status": "active",
     "firstSeen": "2027-01-01T13:52:45.517Z",
-    "lastSeen": "2027-01-02T05:46:30.833Z",
+    "lastSeen": "2027-01-02T12:31:02.898Z",
     "firstTimeOnly": true
   },
   {
@@ -1420,7 +1420,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=Mklvdk9JVklWV3BCRlErQWpVeVl1b25LOGZhTCtLcERSSWowMkJIZWNNclpOR00vUENlenROeEVTYkY1T3J2M0g4MTdIVTg1L3FvUlFRVzRaWGh3eUE9PQ&position=11&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1434,7 +1434,7 @@
     "discountValue": "PHP 196",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=elAyWFl1d0dxcEZFUE5rYytkcjlvSDlRaWM5amw1WkxFNWFLcXgyWVQySnNKRTVTeTYvQzE0Y3czZW91bnBOTHZ1ZkxZcVcwdnMrYmxIOFBzbitwc1E9PQ&position=16&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1448,7 +1448,7 @@
     "discountValue": "8%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=STFiZitVeTRtRjRNV3RzVC8vRXFDQmVXbUM3TjlwTVcrby9FRUQvZlpaN2VyTHM5YkNzTnl4bUIxTEFHMXpqRThCSGZOZWIzeDdPekV3ZCtoV2NhQ3c9PQ&position=4&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1462,7 +1462,7 @@
     "discountValue": "PHP 49",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=RmxoVUJ0U3hhSjZ2TlhsYkhobUxoMzQzSVZOeEVsQytHTTV5UmxEV25OR3pWMlFpcmx0T1lzUDFLdjNhVmYzaTZEYlI5NWxIbWd4MXZHVmUwVlRvTUE9PQ&position=21&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1476,7 +1476,7 @@
     "discountValue": "PHP 19",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=UlAxUHp1NTNxdnd1UWNXMEMzbzVtaWNyMHoxM2dvZDFGTGdLeWI0aHVLUGFObGVCZk9TK0lRWlFVeTZjSFdpWDZ5OFNrYXFpQmtNVXZLZUJVMHFxK0E9PQ&position=22&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1490,7 +1490,7 @@
     "discountValue": "10%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=dng5Q24xeE9Oa0ozcTNUQVRoVnMrejlaYmtuZm9vZE9QdVpxYUtQY0s5SnRuZElKUlhOTHhhVGhJcUhRSlBhVW02VGs4QnBwOU9yclRIL0RXSnlLZVE9PQ&position=13&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1503,7 +1503,7 @@
     "discountType": "unknown",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=bWJ5VkxjZlJ1VDJYVXdacUJLdDZhWFhudEdEVVZJZlJiTytYODNsTExSZndpVC9mdXI4ZVBxZk1vUnlBbXY2N1dDRjlyZHk4Z0pnZk1TWEVtRDRrYmc9PQ&position=23&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1517,7 +1517,7 @@
     "discountValue": "PHP 50",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=RFBvV2xVOEViYnB6eDlLRS9ncWxZVHVmcGdLZDhjY1V5a1h0VmxFd2duVDFhY3ZJNDFic1lndTFyaFlHcEFzNFNLTHI2T1VJN0hrelhLZE5KcW5EK1E9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1531,7 +1531,7 @@
     "discountValue": "25%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grabfood-coupons/?_id=UDBFS3NaZmNPbC90dVF2QmFNb3RlLzU5cExxM2lvNjN5Z044VWM1MzJCMDVMQzFyTDUrKytHRXF3ZTNUeWo0T1dGcHdGa0xQdUtnanpsSVZWZ0JGbXc9PQ&position=19&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrabfood-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1545,7 +1545,7 @@
     "discountValue": "40%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/coupons-food-e-hailing/",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1559,7 +1559,7 @@
     "discountValue": "PHP 670",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/coupons-food-e-hailing/",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1573,7 +1573,7 @@
     "discountValue": "PHP 146",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/coupons-food-e-hailing/",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1587,7 +1587,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=MklQUUMzb05TL3B3c2piN29GaDFScHlhTEVnUkxKMXJMT2ljYUluekwzanRWK3BJaUM1QmgwU2E3SlJvMzNEWnI3aUpXY0hxdWNlSWZPQ21LSTM0T3c9PQ&position=18&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1601,7 +1601,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=MUtpZks4UmJsWHZTbnBEYzA3eU1tWTNJblQ4RHVVTzdXbGZqN09nbGpTQzZ2QmJMTDRBcHBtN3pWa1hlbXNZckFIaURSSHVHV3hmM2VGTDZCSThhZ3c9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1615,7 +1615,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=VXc4bTl6U3BFemFWT21GWThmelpleHcwcWtMR3ZVZ0hOUDZGNnREVjVWbTZJSTRyRHRJM09ScUxUUzQwcGcrUitTS1pGQlhtcS9oVWo3SVZzZjVma2c9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1629,7 +1629,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=ekJTOVFKSnRIbzYvanF3eUJsT1RlMTZ2NnkrSW1XbjAzaTVQODRHNEVFc0Z6ZWdPeDBRYmQ2Rm5CRk5KK3JqWGhnVU5OaGg3OWhMcThZL1hkVkhwbnc9PQ&position=7&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z",
     "firstTimeOnly": true
@@ -1644,7 +1644,7 @@
     "discountValue": "PHP 500",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=ODQ2UXM3ak5XVExZV2ErUFJteHZBOEVLOExHZDZTVGYrSi9ab2M2RWVSRlRKQTJMRXhhb0txTk9HT1BUVnRnaTlPWGc5cXU4V084RVMwWUgyZHVmWmc9PQ&position=12&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1658,7 +1658,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=M2h0c243OW9mZEM2c2s2enRpak8zWUpJenRtTmRIZFpFQjhodWdrUGlUZlNlVGN6ODRaZTlpazRWbitLeGZEYU16YmpVZXQ3Ym1Gd1RGTWlkNzNqY3c9PQ&position=13&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1672,7 +1672,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=dDBnNythZ1BJSkc5MlpLRHFodVhQRzBoT2hZS3hzazhBclpWZVBLR1d5TUFxR0NzUHVwVXA2c1pXaTNHVmxCS2NoQWNLdWdzOERGWnRNWThxVkNZT1E9PQ&position=14&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1685,7 +1685,7 @@
     "discountType": "unknown",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=dkZQa0pJUnR5T25qejlMNEtBalEwaXQrL1BlRmlSTHVPU1F3L1JSMDFaTjZLaEJveUNmSzVwWVhyaDczdHp2RCtqSzJWQ1pVNC81aGRJRFBpek9lc1E9PQ&position=15&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1699,7 +1699,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=UjdrRTV6eDg3L2d6VkczYzhrK0JGR1NKdjJBM0UyWE1Dd2FMenVaVDJCeUtOYUVlYTYzSVNEaXJuNlltRlM1blZXMFl4RGdGL0EvR3c4dTBWZU9EL2c9PQ&position=16&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1713,7 +1713,7 @@
     "discountValue": "PHP 300",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=Mkx0ZThndzY1dzBJeUlSdFB6OTZBT0VrR3diaU5iQVAySXNuZnBiRzNBUW93aWNrYlBlUEROTmUya0JnSlZwbnhxdnBRbEl5QVRSSjJiRktrV2pYSGc9PQ&position=17&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1727,7 +1727,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=UnZCS2pGcHVYUDYzMEtwajRGSytDMWZVWVlVSmozaDNmQXdKb21PaXpEUXpNNFNJSjd0dTZMMFRwOHNoZGJGYklDWk9UbjJ3YkwvRzk3dlJhclV0Smc9PQ&position=18&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1741,7 +1741,7 @@
     "discountValue": "PHP 25",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=MmxlTVdqZGtWcll2RjhBR2NWaS8rSjM3T2d4YWtBTzZLNjFwc2Mrd251Wm8zT1haZXAwM2ptc3VORXJHUU5ub250R21mUk9pZk9aa0w0RXFCUDRocGc9PQ&position=19&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1755,7 +1755,7 @@
     "discountValue": "12%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=enE1cS9VcHFUdjlmUnp0blJnMTBRWDBXaDFLOVowMThkK0czZ2JWN2RQMmRLajIwRE5leGVWVHVDd1B1MjByTXVxdjNycXVqSzR0TEZ5SG42Y2w1NkE9PQ&position=20&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1769,7 +1769,7 @@
     "discountValue": "10%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=UDk4ODZta3RpQTg4Q3RvejZ1YVE3WnBrSUJubXZ1QzBPaFkyZkV2cG5tZlQydmp5QkYyZUZJem4yUVBoY0p5RnczdkJUTTNwN0FSRXBrNlk1THEzT3c9PQ&position=21&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1783,7 +1783,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=NjdXK043TG14bXhTczdxRXgxUFRSV0Q2b2g0OW5ackJnSDErallvN0hQZW9OU0tEUTBWcmNOdU41NWFUOWk5dWZnTDJwc3NFL05aM1dpRWlXa2c1RFE9PQ&position=22&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1797,7 +1797,7 @@
     "discountValue": "10%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=ZjJaMjlSWUwza25CNldWWVFvSVQwSGxjeGxueW5nQzFjbHo2V3BRaGludCt3VkdkbTZZRUhtNVh2S241UXV1V1p2ZTVMUGMwZEV3SEdhWVVXSVNnYVE9PQ&position=23&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1811,7 +1811,7 @@
     "discountValue": "5%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=SEttNGQrV3VRQm9wZE1UVmw5am8vZjdxdjRIbi92eE5TaGluN2ZCNjdqZ0xENUNodWU2SE12NENqQ1gyUnRUa0Z2QkhBTS8rMlV5UUNDV1NQZ3V2c3c9PQ&position=24&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1825,7 +1825,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=S0k4SW9vQ2c5WTJpTUE0eHczbUV2MWRQU3F6ZmlpOGNtNzRSMk8wdEU0SWZuMHlLL3lybE03T2VubG8rT0dJUU5mTFdiektCSnFsQ2tzN0l2U1lieXc9PQ&position=25&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1839,7 +1839,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=NGhYQXRmUDJrSFdvMHhLVXE5M1JsYWlyaUNMWXpPSXFTbTN5cC9pUXZFUDZ4amtoNFpFYkNmTVFrTktDUnkxQ1JBcGltRU5SZ05XYXJwWTR4NTd6UkE9PQ&position=26&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1853,7 +1853,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=ZElPOUpCbzRNZXhMWi8vMXpSVWd3UEMzUHVRSEZRZ01PWXVyeHRrK2lyenY4ZjQ0QUNlZE0xS3RCRWFxWlN2UTZFZ3Ewc1dBUjg1aTd4QUhteUZXNXc9PQ&position=27&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1867,7 +1867,7 @@
     "discountValue": "25%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=UjZaZWNMQkRqQXB4L2FMd1B1STkvWnFXVFdubTBSOW9EU1dud0cybEdrUW8xb3RRenBNWjdkN1lMNnMvVENRK01rY3ZKVktyN2F3aUZmL082ZGVIaFE9PQ&position=28&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1881,7 +1881,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=V1hvUU5rT09yZ2Q4NFlaVHlaYzFYdFlXU0hDMGppZU9PMitaSDVBY2hvK01xdyswOStReU43T2x2OG5PM3IxRko3aTdQYy9SYUZ4UEhLcitSNzJJQUE9PQ&position=29&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1895,7 +1895,7 @@
     "discountValue": "8%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=Qm95VmF4aWJmUGd3ak4rRmRVcENyRXQwQ0srdWpMdTQvVGZuN0lXK2F5NnFpcUNqOXhvREc1R2xLbXo1SnppenpUdE1jck1SWENIeDF3OUhYemkyZGc9PQ&position=30&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1908,7 +1908,7 @@
     "discountType": "unknown",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=MldCSzZZRUE0amFLUVcvdGZua0ltd1hMUGhkSDF6MmpMdzFBL3g1UDhNUnlEYlRlSElQWHo5b05DK3NRaVpaNks4aFBSMmV0REk5dHJKM2lXcGVEeEE9PQ&position=31&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1922,7 +1922,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=YmsvTGNHSkhkSmVXb1NXai9pMm1WR2F5SWNueUFQdGdsSVNYbWc3djBoVnNMdm5hd3cxTWZYSWRHOWlGcXdLMlRnN3RGVjd2Q1h6NjhnM00xQlRGd2c9PQ&position=1&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1936,7 +1936,7 @@
     "discountValue": "5%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=OGtmcm5MOU1SUndITEhOZ1FobTFlZ3A3ck1BWEdLZVdUKzdNM05PRjlLb3hhT0pycjJJeVVFVjh2MjZqb2dGSUVVMGhIdXkwZy9zSnBpVGxDTm94eEE9PQ&position=4&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1950,7 +1950,7 @@
     "discountValue": "7%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=UHV3MUhuRXF6RmxXTWNhNU4zVkVoWjZyakhxYTN6Q2FaVlNjOFVkVnlvakJaMkU3QW1EZG5uUjQvL0I0OHFqSWJyOURCR3RjTUwrN2lsZlBCc2JsNGc9PQ&position=5&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1964,7 +1964,7 @@
     "discountValue": "5%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=OEtTSldFY2NkVVpSNzVDeHAwckZlNGM3VFJDbzVzWHdRcHF5OWdrU3owUThRaUZxZXprN09RbUZzNkdCbDkvclBGd1VEdnhyR25ndUdJOVUzZ25OQnc9PQ&position=6&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1978,7 +1978,7 @@
     "discountValue": "PHP 300",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=NUdmQUxuN1NKNVAzY0sxZWNpSWlURzBlcUcrN0J1NVp4QjNIeUhha3Z1My82S1grNkdOM29pUFIzb2psMFVlREJpalhWd2JnMkFZZkE5czRDSU8xU0E9PQ&position=8&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -1992,7 +1992,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=QUE2elQ4VnowZENLaHF5aExmbzhMSDBUY1NGT3JGNkZTYjlxTW11MlRPVVV0cUlIMXhkOS8raDN2OXlPcGx6eGluRHE2eFVyUm01aUlaRU42Uk1GV2c9PQ&position=9&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2006,7 +2006,7 @@
     "discountValue": "12%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=UHh2OWhVd1ZZbkZqWDR6TWlqWkVWV2YxVUtIa1RTSFJqSWdkSUxSOVFpK1BISTg0L25YRC9NTlliTkhWbEd6N0lLVXk4eGJUQUlZVUpmUS91UlBiM3c9PQ&position=10&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2020,7 +2020,7 @@
     "discountValue": "13%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=cnNVVWg4RCtmZkd5MWdCN2xHRDYxQytibUk2STB0L3ZsRVhjOXNQZ1ZTV2c5Wms0VS9OcXhpaDFPdit2QzlTQ1l6MFlXbkJ4WWtnUnRLN0N1bVNlMkE9PQ&position=11&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2033,7 +2033,7 @@
     "discountType": "unknown",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=dU9kMU1JTzhvNEJWS0l4QnlmQXRuQ2dMUlAzOTI2Zm01c2tQSWZpejMrbUR5M29ZbGJBdFRKQkt6WmF6OGZRTW5QbEpDMjEvQ3VUbmtsTUpqUGRrcGc9PQ&position=12&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2047,7 +2047,7 @@
     "discountValue": "70%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=U2t3S3liMURJOFhldVNBZTV3TldFbXVUMU14WEFVcEFxL1ZaREw2WTVFVG9Yc1E3dXdhNEZDS0ZmTGdUcldCWUozZXE4TUc2MHV5OVc1RTZ6c0tnNXc9PQ&position=13&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2061,7 +2061,7 @@
     "discountValue": "45%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=MVBHMnN0dk1xL0FQeHlzY1BPSDJLcTltcGR2aS9aWDlRUXpjeXgyQUdWeUdBcHRVckQzNG1oN1cxR21xaXdTbzRnVDJ5VDVmaFVFclQzOExhQ29FV1E9PQ&position=14&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2075,7 +2075,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=NXRyQ2lKcmEvNVlhUVp3SGVJd2kvbmxBcmVsWGFOd25qTjVENE9BdFVuQWJ1U0xUVjBaTTNxTTUyc3gxbTBRcTRMcEVlZDdFTjdCL3A5R2xNRmNKL0E9PQ&position=15&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2089,7 +2089,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=UkhpV3pzR2d1V1ZLS1lib3d0ZFZCRHVGRWVsNUpOV0dEdkhyMXprVDBYbFE0RWY2dkV0clA4TDk4WE91aHhwOGdkZEs0YkQ1N2NDNEZrYlo5dXVZdVE9PQ&position=16&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2103,7 +2103,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=R3RHaEtNMFM4OWVPaVpoNXBlWThmQVNjSWVKOUJ6ZWV0NUo5bXpjNmEvSk1Pb1FHN25tdVRVcmYxS2wxREZ0dEUzeGp5ZnJNZ0lIbEpsRkFlTFp0OEE9PQ&position=18&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2117,7 +2117,7 @@
     "discountValue": "PHP 800",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=YW9KMlZLaFA0bVV5alVFaGxyN1NQa1BCZXdnOW5RSFY4VjVDenp4RDgwOUlha3hSeUs0OTJlSGp4ZnIzQWpIaUN5dGNVaksvalBMTUJrUTlaZGRGa1E9PQ&position=19&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2131,7 +2131,7 @@
     "discountValue": "35%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=WlBGcTZ2Q1lBZ1RMeGR1c0pjdENSQXd3Zk03Y0Z5L2JtTnJyeHZCdTBJV0R5MEk1Mzc0bWxJamN3QnVTVXJObXREeTdkb0FKQ1d1bTl4Vzc3eHRQNHc9PQ&position=21&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2145,7 +2145,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=dG52aEo0aHExdElKbmRnUTZ5c2RMTmovdkYxWEdHZTIyWVFCWU5aT0wzUitjNjY0SmlVU0dYRTlTWllrSXJEbzJzdmF6UjF0WlBqR0hXL1pPSnlaVGc9PQ&position=22&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2159,7 +2159,7 @@
     "discountValue": "PHP 100",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=SllYNStQbW16R1MycjFlQVFxRU1ESXFFQ2JMMHlrWjAvcmNLQ3N4YlY2bDlwVmpKdWg3dkFXRCtoampzWWRnbFRzdzAwUHJ2SmdXMDQyckVHZDdzWkE9PQ&position=23&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2173,7 +2173,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=WXVtVXFhMkhUWmcyL3lGNkIwRVFHcjVUQUUwTkM1M3dZZURKV0d3ejVCQlI0R28zRllycnRaandrV3JoQ1ZQTDBvYmVBMnhCVDkwWmErb1Z4T1I5dEE9PQ&position=24&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2187,7 +2187,7 @@
     "discountValue": "PHP 500",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=bkh0dFBHdzVFdW1TVGZyZEkzWGZHQmxxMHNTOXNkb2hHUklPWUhCMGRMOU85YU82Y290TzRVYWluOWJQNnZFeUhpTkVzN3FvSHZocm13WnlEa0FsbGc9PQ&position=25&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2201,7 +2201,7 @@
     "discountValue": "45%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=c0hGaUo0TzJ1R1llR3lDeEptTGh6RlYrKzlwMDR6QmsrVEZQT2RjaklkZDV3bm9HZEJrYTBMWk9iK2FtV2JWMGdhRTlObHlTeFpIZldlNUdDQ293WkE9PQ&position=26&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2215,7 +2215,7 @@
     "discountValue": "PHP 300",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=THlzY01UZUVTN0dRUXRmRnNQNGRpdVpraFl6eFd0UnhVL0kxdWZObVh6UmoyQ2tXMnllRis4UC9GaWFNY1Y4N2xrTU16YldwL0FldTR0di9SMVVRRUE9PQ&position=27&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2229,7 +2229,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=TXpvQ3o5QStTb2ZjSW1MclE0SUJ1M3l5c1k5aE45MysweENiYnNqc2NpOGFQclMyZzZHRHJ1U2RxOHoydjdmY0lFQUI2dlFwOFQ5RVJQbi9OS1M3R0E9PQ&position=28&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2243,7 +2243,7 @@
     "discountValue": "PHP 130",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=MUtzemY0MjVTU0oraTcyaVlrZ3E5bU5odFp1Y3R2K1pJcjlHS0dHbTN6dGd2RmZ4bG9FemZNQXVwTDlSVmRLQklhMlh1RlVVeE9oT0VJNmZDb01CRUE9PQ&position=29&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2257,7 +2257,7 @@
     "discountValue": "PHP 800",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=bGtQTjc2aWtxcVU1aHNCZkhHcko2RHhiVEdxQ0hHQmlQMHM1MC9DRmp2RDFiRUgyTDJEQTlOL2VPZEczeXFYUjhid3M4elF4Q1BLSEltWFdUK2FrSWc9PQ&position=31&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2271,7 +2271,7 @@
     "discountValue": "PHP 500",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=WFlBTXQrWUg0SERhL0VSa2F3RVNMRjZ0Qnp2dXpvVWtackpXcnJlclhzajIySUpvRVF5WGVGZ2wxT3lVWExVcjFIVGhsUE5UdkQvWHNNMklhdjg0VGc9PQ&position=32&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2285,7 +2285,7 @@
     "discountValue": "10%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=KzZBTTIzRVVtdDREeEZYVm5LRERkOXY1eHVlWTd4bnUzNU92MjFhV0F3Tmp5ZUcxWHlTd3ZQTGVPZFVxZk81UHFlYjJjM3Q3U2VVcXdtRTFEM2Vxc3c9PQ&position=33&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2299,7 +2299,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=My9IYmM5cEF4TUI1eG5WUm9DSXJmaFBBMTJzcTRBYkhndWNIajkyYXB1UG5paEVlcko4QlAwWlBxRU5qN3AzdjdiRHVrek5pSUZlM2FEdkU1Qk82eWc9PQ&position=34&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2313,7 +2313,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=WVovdTd6RHlnK3BGWkdsSWZVcGxiMmhISEQrNVRTT3Y1MzVuV2F6T0NnTkhQbmVid01nZkhHT0xMMFc5dU1jbGlsRm5oc0RIM0hGRFluWTJ1TEkyRFE9PQ&position=13&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2327,7 +2327,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=dzhwcllLTXhyTUpDK2IxMEZUM1ExZWMzbVFqZlBROGtoT081cktROEtkOUdWUDZ2ZTJCU3VpdkJOS3VqWDF2aE9EeGNzQ2FsT0NueWhuWjZ6Q1hjQXc9PQ&position=14&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2341,7 +2341,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=c1czSTRHQzRIajdyVGw1dXdEUFl5OUpmZFlmeHNRZXVvdS80ZW4rQ2Y4ejlFbDNaaFBobjJKOHFPQVdrNWdxcXB5aFl5OHlVWFVKZHVnUldVbTdjNXc9PQ&position=15&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2355,7 +2355,7 @@
     "discountValue": "40%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=Y0h1RzRZYlVyTndNUS81RnZhOU12V3V4TG5ob3g1TG5hN0krQlFBWExKaE9rTkRabWRGdVJwRGkwbVlPNnM0dm91d3V3VjFjQTZ4dFRCWWNCUjBEMWc9PQ&position=16&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2369,7 +2369,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=SE1nMG9xY0lHWUFyb2FnOHZhZUZOTE1aZktlVTNhVUFhcUZOY3NwVWdIVXArN0l5UGxUbEhpQnkwK2Z2c2c3Z21MV2kzMFVvSTVoZ1FTU2hzYTA3Q2c9PQ&position=20&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2383,7 +2383,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=UXdoc28xQnVCVGZWeWV6REZEeU9sbnNHWjFIeVUrck5GZWdFVm5WZDZ3MmhPQkt5amp0eWRyRG8yelhGOW42TitjTEdlaVlzSXp2RisvY0FobnJTRkE9PQ&position=21&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2397,7 +2397,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=NU84ME5pSUlJdUJuNmRKYzNVWU00ampFLzNRZHorYzh4eHNLNm9WYzlpZ3c4Zk9MMk5aeHcwRGQzYVRVRkk3a2J4aEZNbm1jKy9Tdk9sZ3R4U29qZ1E9PQ&position=22&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2411,7 +2411,7 @@
     "discountValue": "PHP 15",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=OFBuMkxLUE1wVllwL3FXdW93V3dmMEM5NVkzaXIxQlNPNVk1VjJ6Y3krQUJBVTFScVZMZHArZnI3bXNjdEJxckthVXA5dkNwaFUxcFBQTEdYeDBMeWc9PQ&position=23&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2425,7 +2425,7 @@
     "discountValue": "25%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=U01uM3JiQ1BxV2tnbWpVZUdxT0FhdXRQemhENGVuVlRHbmQ2Y1VUdXh4dmZpS0Y0VUFteW9QMStOWmc5eXhicVhPd2pvcE9BKzJFeklyb1ArYXZIT1E9PQ&position=24&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2439,7 +2439,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=cUZhanRMM0pjSjN2RTVCMy9Hc25zdzM3QTlqLzVocWM4OWIxM0U3MU9EalZOQ2wwbDZTSGJDcW80N1BHcEhaQmRON1VXTWd6Ulp1YWxtbmFQQmlnZWc9PQ&position=25&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2453,7 +2453,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=T2txL1NnUlZhcVRJSDRvLzFmNDhlY2pZTXhGdmRvUzIySlh3K0VOK2Z5WTIzbC9QRXkyMkp5ZkoycHBzdXpseW1OeGV4N0FpYVVGQmdFNTg4aC92dlE9PQ&position=26&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2579,7 +2579,7 @@
     "discountValue": "PHP 500",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=RXduODVOWVZBOUp5T2RTS01oVUJyNjhJOSt6RFRpNytXaW94OUk5M1VjVU1YaVJlY1I4NjNkeUlHRi9ZcDF5eEt2L0o3RW1aRG8zSFoyVDYwTGQ0WWc9PQ&position=7&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-11T07:43:05.316Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2593,7 +2593,7 @@
     "discountValue": "PHP 300",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=VHc1c1hnNDI2QmJaUUovVTN2WVFLTUVvMzFFelFXbUFrbkU4d2xxaDMxdXd2M29SVi9vNzdvTGhNY3p1THFnZmVGUHV0RWhjdUhLSDNCUVkrb1QvN0E9PQ&position=17&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-11T07:43:05.316Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2607,7 +2607,7 @@
     "discountValue": "5%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=VWcraThlWWhLSzcyeHpnd2hxNlZrV0hkd2V5bmFENlVnbXJpV05PYzlZK0lFeDZOZElRQWdYNGJMRWhtLzdyQVRVVndaeTJBd2FOdUFTYVFneVFMaHc9PQ&position=20&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-11T07:43:05.316Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2621,7 +2621,7 @@
     "discountValue": "PHP 500",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=TmJQb1lNMUZJU242NmF1bVRqckl4K0Exclp6L3ZzOXl1YnB3d0hKK25JcVRnRHE1bW1yQ0ZjRWxJVlZsVS93UnRzQUVBSkpScXBpenRzbmdPVW1CTkE9PQ&position=30&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-11T07:43:05.316Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2649,7 +2649,7 @@
     "discountValue": "15%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=Tmd0MTZ1dHRjKzd2Ri9sSGxoTHZTMk00cmROd081enc3Y0g1KzVyTER5bHRhM20vVFp6M0JFVThjaUlIMjJjSTJEN0Y5QjMzait4SVRqMFlIbDhGK1E9PQ&position=5&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2663,7 +2663,7 @@
     "discountValue": "18%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=ZnRydVA3THA5ZFZXeTVRL3hnNkJBN2JublIxV2hKY05KTE8wZEhabXp4Vm1DSmJPcDBaQmQ4RHNvZGI2WWVlcFhUZy94WkNHVURuSTd1bVArOWJvVVE9PQ&position=6&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2677,7 +2677,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=K0VtR2hYMm5BWUVzZm15TGNtbEFtTmRTUFRPZXp5cUx3NTFDZWk1alV5ZlFiZUtibk9rVUQrS0lHa3BKZWE5anlnckF5TnZwbjRseU9lU3dQNDZCWnc9PQ&position=8&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2761,7 +2761,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=cmhqQXJVUjY2VlZMa3RoTTJqcmtsTENPeGtpQnJDMUFsaFM4VXNlSVJyYmhHQ2JQcHBlLzFJdTNpUi9Wd3RZMUZERjRKUENBRktSNmFyT0FuVmFMVEE9PQ&position=10&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-16T11:37:00.702Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2789,7 +2789,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=OTlEb1ppUkdaYVBLRFBlNjZ1dXVWd2NaZlJ6NHZ2VlFsenV3ajZ4NTVNS0VnVGI3QW1oM2RoVURTaG9mTGRjTHBvMnQ2bDNiSmJSeHRzMHdOQm5lNWc9PQ&position=3&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-18T04:57:14.764Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2858,7 +2858,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://iprice.ph/fashion/get-up-to-50-off-havaianas-collection-with-lazada-promo/",
-    "status": "expired",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -2987,7 +2987,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=WUttekZYTEx6SDBKY3FqNFhTSEpyVzA5clRLQ0VudmhxRlJUd3J2d1d0elBzbFQ0cDZ4UkZRTExXaGZ4NWVLaDd6UVhJSm9QMElRallEUU5XY1lNcUE9PQ&position=10&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-20T04:39:21.099Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3001,7 +3001,7 @@
     "discountValue": "PHP 400",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=YkErOGd2eVcrcEFmaENyd0YvQ2ppNG9pdWJGcHNzV2JXY3Vab0VVbXY3Nk12b1FUcFk5Yndvc08vVzVmdkp4VHd2VTVFc1ZyR255bkE1TDdaY1pyVHc9PQ&position=11&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-20T04:39:21.099Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3015,7 +3015,7 @@
     "discountValue": "PHP 199",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/lazada-coupons/?_id=ZUtKMEE4bUVwYzVvQ2I3SFhQbDdpdGR2YUxxRmZHeHFUbndtS0hQeTZNaXhYTXFMYTE3S1E3WTNhRnowRFVDdzliT2lhaFdmT3RUMjhweEZqRkVvdnc9PQ&position=2&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Flazada-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-20T04:39:21.099Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3029,7 +3029,7 @@
     "discountValue": "50%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=K25HZ2VRUnUySjJxWE9sZUltRjJSUlQwMlpZRGRIVnVpcVgrTlV6cy9aREN4R3BDdVc2Tm9Mdkw1UzdHeDRuYk9LL29RdGxnNVhpQjMyem9ncnY3UUE9PQ&position=8&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-20T04:39:21.099Z",
     "lastSeen": "2027-01-02T05:46:30.833Z",
     "firstTimeOnly": true
@@ -3072,7 +3072,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=bWlkUXZWV2pEWmk4VEpXSFc1RG0ydGxncWlQbkpEUURteTAvMmw1Y1ZTQlAwa3BSWjBkSXNEcVN5eVpwdThkMXZUeWw5bjBJMTFFVE9PN3duZFZ3Q2c9PQ&position=9&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-21T22:41:26.962Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3086,7 +3086,7 @@
     "discountValue": "30%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=d1JOQ0E3TU9CWG8ra05manJOU1NweGRqQjhZQkwvZ1UvUC9kcnFxMEpxT2xjdUNYNWVLclU2K1ZlNVg3VGxJdGIxTzhOSzdWWmRxZkRNU285QXpuVWc9PQ&position=12&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-11-04T18:14:04.269Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3100,7 +3100,7 @@
     "discountValue": "PHP 300",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/grab-coupons/?_id=TmZlYy81SXFWT3N3WEtSQzBGOUZwU1F2bTZ3YnRZa3NpVUxoU3JnTTlHY2ZiNmo4QjhBT3VWOWxiOUlnRkgwb2dRTEhaMDNNUWY1bjA1VExzM2VKQkE9PQ&position=5&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fgrab-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-23T17:36:06.387Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3114,7 +3114,7 @@
     "discountValue": "18%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=cnNGdXdOdWJseUw4UmpIUlo4Z3QzQjkxNEN0WWh0WEJmTld6MUppTjh3d3hlL3F6ZS9XUFE1a1h1NHhlNnNydmROaE1KRFBHVzc3L09rdEp0T3p1Q1E9PQ&position=0&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-23T17:36:06.387Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3128,7 +3128,7 @@
     "discountValue": "20%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=dTdMNGJ3WE16bnBXNnhnL3E1MzArM0NvSWh5RWQ5bjA2c0w2cHBJSTNmMWZjRWZlS2JBMFJTTnJudjlpZzRRa3N1V1JVakxKZmRWbGlhU3VTNTdIL3c9PQ&position=4&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2026-12-23T17:36:06.387Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3408,7 +3408,7 @@
     "discountValue": "70%",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=S29MNHA2aWkwMEI2M0VqSk9IN3RzSkgzTEp1WjNTL0hvUWpWV3NsNkRrMS91WVlkVkhTRFp6Mk1UVEI4K01YbzgxUjRKWWoxK28wTFRZUFczeWZyVVE9PQ&position=3&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2027-01-02T05:46:30.833Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3421,7 +3421,7 @@
     "discountType": "unknown",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/shopee-coupons/?_id=VkRNWGtRRXZnTWF6dU12dWVxYmJUVWpjUVNhdk1PVkRuQ2p2YnZxSWpoWUFwS0JUYmdhMHBoU25wVVpjckxNamUyelczNHBaV0ZpODV6OWU2TXNMbnc9PQ&position=4&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Fshopee-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2027-01-02T05:46:30.833Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
@@ -3435,7 +3435,7 @@
     "discountValue": "PHP 150",
     "region": "Philippines",
     "sourceUrl": "https://coupons.rappler.com/foodpanda-coupons/?_id=dzZ4S2ZXMUREU0dlUjZCQUw2cVFMK29DejdUeGl6WERCZE4rN3FvMVcyZDF4QlNEREZGNXZhR2E5TDZPZ2xZNERzQytTTlNnWjkwQzFEdEl2NEMzV3c9PQ&position=9&sub_product=coupon-store&_exit=https%3A%2F%2Fcoupons.rappler.com%2Ffoodpanda-coupons%2F",
-    "status": "active",
+    "status": "unknown",
     "firstSeen": "2027-01-02T05:46:30.833Z",
     "lastSeen": "2027-01-02T05:46:30.833Z"
   },
